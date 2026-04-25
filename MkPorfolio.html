@@ -1,0 +1,1870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mithali Kunder — UX/UI Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+  --burg:#6B1E2E;
+  --burg-l:#8B2E40;
+  --burg-p:#C4637A;
+  --blush:#F2D4D9;
+  --blush-l:#FAF0F2;
+  --blush-m:#E8BAC2;
+  --cream:#FDF8F6;
+  --dark:#500c17;
+  --tmid:#7A4A52;
+  --tlight:#B08090;
+}
+
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden}
+
+/* ── NAV ── */
+.nav{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:0 48px;height:64px;
+  background:var(--burg);
+  position:sticky;top:0;z-index:100;
+  border-bottom:1px solid rgba(255,255,255,0.08)
+}
+.nav-logo{
+  font-family:'Playfair Display',serif;font-size:18px;
+  color:var(--blush);text-decoration:none;letter-spacing:0.03em
+}
+.nav-links{display:flex;gap:0}
+.nav a{
+  text-decoration:none;color:rgba(242,212,217,0.65);
+  font-size:11px;letter-spacing:0.15em;text-transform:uppercase;
+  padding:0 18px;height:64px;display:flex;align-items:center;
+  transition:color 0.2s;border-bottom:2px solid transparent
+}
+.nav a:hover{color:var(--blush)}
+.nav-badge{
+  font-size:10px;padding:6px 16px;
+  background:var(--blush);color:var(--burg);
+  border-radius:100px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nav-btn.primary {
+  background: var(--burg);
+  color: #fff;
+  border: none;
+  box-shadow: 0 6px 16px rgba(107,30,46,0.2);
+}
+
+.nav-btn.primary:hover {
+  background: #8B2E40;
+  box-shadow: 0 0 0 2px rgba(107,30,46,0.15);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ── HERO ── */
+.hero{
+  display:grid;grid-template-columns:1fr 1fr;
+  min-height:calc(100vh - 64px)
+}
+.hero-left{
+  background:var(--cream);
+  display:flex;flex-direction:column;justify-content:center;
+  padding:80px 64px
+}
+.hero-tag{
+  display:flex;align-items:center;gap:12px;
+  font-size:11px;letter-spacing:0.3em;text-transform:uppercase;
+  color:var(--burg-p);margin-bottom:24px
+}
+.hero-tag::before{content:'';width:32px;height:1px;background:var(--burg-p)}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(36px,4vw,56px);font-weight:400;line-height:1.1;
+  color:var(--dark);margin-bottom:20px
+}
+.hero h1 em{font-style:italic;color:var(--burg)}
+.hero-sub{font-size:15px;color:var(--tmid);line-height:1.75;margin-bottom:40px;max-width:400px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-block;font-size:11px;padding:14px 32px;
+  background:var(--burg);color:var(--blush);
+  border-radius:100px;font-weight:500;letter-spacing:0.12em;
+  text-transform:uppercase;text-decoration:none;transition:background 0.2s
+}
+.btn:hover{background:var(--burg-l)}
+.btn-ghost{
+  display:inline-block;font-size:11px;padding:13px 31px;
+  border:1px solid var(--burg-p);color:var(--burg);
+  border-radius:100px;font-weight:400;letter-spacing:0.12em;
+  text-transform:uppercase;text-decoration:none;transition:all 0.2s
+}
+.btn-ghost:hover{background:var(--blush)}
+
+.hero-right{
+  background:var(--dark);position:relative;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:48px
+}
+.stripes{position:absolute;inset:0;display:flex}
+.stripe{flex:1;border-right:1px solid rgba(242,212,217,0.05)}
+.stripe:nth-child(odd){background:rgba(242,212,217,0.04)}
+.hero-portfolio{
+  position:relative;z-index:2;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(52px,7vw,88px);font-style:italic;font-weight:400;
+  color:var(--blush);opacity:0.9;line-height:1;margin-bottom:32px
+}
+.hero-stats{position:relative;z-index:2;display:flex;gap:16px}
+.stat-box{
+  background:rgba(242,212,217,0.07);
+  border:1px solid rgba(242,212,217,0.14);
+  border-radius:12px;padding:16px 20px
+}
+.stat-n{font-family:'Playfair Display',serif;font-size:30px;color:var(--blush);line-height:1}
+.stat-l{font-size:9px;color:rgba(242,212,217,0.45);letter-spacing:0.2em;text-transform:uppercase;margin-top:4px}
+
+/* ── SECTION BASE ── */
+.section{padding:100px 64px;max-width:1440px;margin:auto}
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-size:10px;letter-spacing:0.3em;text-transform:uppercase;
+  color:var(--burg-p);margin-bottom:12px
+}
+.eyebrow::before{content:'';width:24px;height:1px;background:var(--burg-p)}
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(28px,3vw,44px);font-weight:400;
+  color:var(--dark);line-height:1.15;margin-bottom:12px
+}
+.section-title em{font-style:italic;color:var(--burg)}
+.section-sub{font-size:15px;color:var(--tmid);line-height:1.8;max-width:520px;margin-bottom:56px}
+
+/* ── WORK ── */
+#work {
+  background: var(--blush-l);
+}
+
+.work-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid var(--blush-m);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(107,30,46,0.12);
+}
+
+.card-thumb {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ct1 {background: linear-gradient(135deg,var(--burg) 0%,#4a1020 100%)}
+.ct2 {background: linear-gradient(135deg,#2C1A1D 0%,var(--burg) 100%)}
+.ct3 {background: linear-gradient(135deg,#7A4A52 0%,#3D0E18 100%)}
+.ct4 {background: linear-gradient(135deg,var(--burg-l) 0%,#2C1A1D 100%)}
+
+.thumb-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 9px;
+  padding: 4px 12px;
+  background: rgba(242,212,217,0.12);
+  border: 1px solid rgba(242,212,217,0.2);
+  border-radius: 100px;
+  color: var(--blush);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.card-body {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.card-type {
+  font-size: 10px;
+  color: var(--tlight);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 13px;
+  color: var(--tmid);
+  line-height: 1.65;
+  margin-bottom: 16px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.tags span {
+  background: var(--blush);
+  color: var(--burg);
+  font-size: 10px;
+  padding: 4px 12px;
+  border-radius: 100px;
+}
+
+.case-study {
+  margin-top: auto;
+  border-top: 1px solid var(--blush-m);
+  padding-top: 16px;
+}
+
+.cs-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cs-label {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--burg-p);
+  min-width: 70px;
+  padding-top: 2px;
+}
+
+.cs-text {
+  font-size: 12px;
+  color: var(--tmid);
+  line-height: 1.6;
+}
+
+.case-actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.case-btn {
+  font-size: 12px;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.case-btn.primary {
+  background: #6B1E2E;
+  color: #fff;
+}
+
+.case-btn.primary:hover {
+  background: #8B2E40;
+}
+
+.case-btn.secondary {
+  border: 1px solid #6B1E2E;
+  color: #6B1E2E;
+}
+
+.case-btn.secondary:hover {
+  background: #F2D4D9;
+}
+
+/* ══════════════════════════════════════════
+   MORE WORKS SECTION — Creative Gallery
+══════════════════════════════════════════ */
+
+#more-works {
+  background: var(--cream);
+  padding: 100px 64px;
+  max-width: 100%;
+}
+
+.mw-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 56px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.mw-header-left {}
+
+/* Category Filter Tabs */
+.mw-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.mw-filter-btn {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 8px 20px;
+  border-radius: 100px;
+  border: 1px solid var(--blush-m);
+  background: transparent;
+  color: var(--tlight);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.mw-filter-btn:hover,
+.mw-filter-btn.active {
+  background: var(--burg);
+  border-color: var(--burg);
+  color: var(--blush);
+}
+
+/* ── CATEGORY BLOCK ── */
+.mw-category {
+  margin-bottom: 64px;
+}
+
+.mw-cat-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.mw-cat-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--dark);
+  white-space: nowrap;
+}
+
+.mw-cat-line {
+  flex: 1;
+  height: 1px;
+  background: var(--blush-m);
+}
+
+.mw-cat-count {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--tlight);
+  white-space: nowrap;
+}
+
+/* ── POSTER GRID (masonry-like) ── */
+.mw-poster-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.mw-poster {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  group: true;
+}
+
+.mw-poster.tall {
+  grid-row: span 2;
+}
+
+.mw-poster.wide {
+  grid-column: span 2;
+}
+
+.mw-poster-img {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.mw-poster:hover .mw-poster-img {
+  transform: scale(1.04);
+}
+
+/* Poster gradient bg fallbacks */
+.mw-poster-bg {
+  width: 100%;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s ease;
+  position: relative;
+}
+
+.mw-poster:hover .mw-poster-bg {
+  transform: scale(1.04);
+}
+
+/* Hover overlay */
+.mw-poster-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(80,12,23,0.85) 0%, transparent 55%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+}
+
+.mw-poster:hover .mw-poster-overlay {
+  opacity: 1;
+}
+
+.mw-poster-info h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  color: var(--blush);
+  margin-bottom: 4px;
+}
+
+.mw-poster-info span {
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(242,212,217,0.6);
+}
+
+/* Always-visible badge on poster */
+.mw-cat-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 8px;
+  padding: 3px 10px;
+  background: rgba(242,212,217,0.12);
+  border: 1px solid rgba(242,212,217,0.22);
+  border-radius: 100px;
+  color: var(--blush);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
+}
+
+/* ── UI WORKS SHOWCASE ── */
+.mw-ui-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.mw-ui-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid var(--blush-m);
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.mw-ui-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(107,30,46,0.1);
+}
+
+.mw-ui-card.featured {
+  grid-column: span 2;
+}
+
+.mw-ui-thumb {
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mw-ui-card.featured .mw-ui-thumb {
+  height: 240px;
+}
+
+.mw-ui-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.mw-ui-card:hover .mw-ui-thumb-img {
+  transform: scale(1.04);
+}
+
+.mw-ui-thumb-bg {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  font-style: italic;
+  color: rgba(255,255,255,0.15);
+}
+
+.mw-ui-body {
+  padding: 18px 20px;
+}
+
+.mw-ui-body h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.mw-ui-type {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--burg-p);
+  margin-bottom: 8px;
+}
+
+.mw-ui-desc {
+  font-size: 12px;
+  color: var(--tmid);
+  line-height: 1.6;
+}
+
+/* ── BRANDING / VISUAL DESIGN ROW ── */
+.mw-brand-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.mw-brand-card {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  min-height: 240px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.mw-brand-card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.mw-brand-card:hover .mw-brand-card-img {
+  transform: scale(1.05);
+}
+
+.mw-brand-card-bg {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.4s;
+}
+
+.mw-brand-card:hover .mw-brand-card-bg {
+  transform: scale(1.05);
+}
+
+.mw-brand-info {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  width: 100%;
+  background: linear-gradient(to top, rgba(80,12,23,0.9) 0%, transparent 100%);
+}
+
+.mw-brand-info h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  color: var(--blush);
+  margin-bottom: 3px;
+}
+
+.mw-brand-info span {
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(242,212,217,0.55);
+}
+
+/* ── SCROLL STRIP ── */
+.mw-scroll-strip {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.mw-scroll-strip::-webkit-scrollbar { display: none; }
+
+.mw-scroll-item {
+  flex-shrink: 0;
+  width: 180px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.mw-scroll-item-bg {
+  height: 240px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.mw-scroll-item:hover .mw-scroll-item-bg {
+  transform: scale(1.03);
+}
+
+.mw-scroll-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(80,12,23,0.85) 0%, transparent 100%);
+  padding: 28px 12px 12px;
+}
+
+.mw-scroll-label h5 {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px;
+  color: var(--blush);
+}
+
+.mw-scroll-label span {
+  font-size: 8px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(242,212,217,0.5);
+}
+
+/* Behance link banner */
+.mw-behance-cta {
+  margin-top: 56px;
+  background: var(--dark);
+  border-radius: 20px;
+  padding: 40px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.mw-behance-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-style: italic;
+  color: var(--blush);
+  margin-bottom: 6px;
+}
+
+.mw-behance-text p {
+  font-size: 13px;
+  color: rgba(176,128,144,0.8);
+}
+
+.mw-behance-stats {
+  display: flex;
+  gap: 32px;
+}
+
+.mw-bstat {
+  text-align: center;
+}
+
+.mw-bstat-n {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: var(--blush);
+  line-height: 1;
+}
+
+.mw-bstat-l {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(176,128,144,0.5);
+  margin-top: 4px;
+}
+
+.mw-behance-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: var(--blush);
+  color: var(--burg);
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.mw-behance-btn:hover { opacity: 0.85; }
+
+/* ── ABOUT ── */
+#about {
+  background: var(--cream);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about-sidebar {
+  background: var(--burg);
+  border-radius: 20px;
+  padding: 32px 28px;
+  position: sticky;
+  top: 88px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--blush-m);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: var(--burg);
+  margin-bottom: 18px;
+}
+
+.about-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--blush);
+  margin-bottom: 4px;
+}
+
+.about-role {
+  font-size: 10px;
+  color: rgba(242,212,217,0.5);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: rgba(242,212,217,0.7);
+}
+
+.c-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.skills-heading {
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(242,212,217,0.35);
+  margin: 24px 0 12px;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-tags span {
+  font-size: 11px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  color: var(--blush);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.about-bio {
+  font-size: 15px;
+  color: var(--tmid);
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.astat {
+  border-left: 2px solid var(--burg-p);
+  padding-left: 16px;
+}
+
+.astat-n {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  color: var(--burg);
+}
+
+.astat-l {
+  font-size: 10px;
+  color: var(--tlight);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.tools-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.tool-pill {
+  font-size: 11px;
+  padding: 6px 16px;
+  background: var(--blush);
+  color: var(--burg);
+  border-radius: 100px;
+}
+
+.exp-item{
+  padding:20px 24px;background:#fff;
+  border-radius:12px;border:1px solid var(--blush-m);margin-bottom:12px
+}
+.exp-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.exp-role{font-size:15px;font-weight:500;color:var(--dark)}
+.exp-period{font-size:11px;color:var(--burg-p);letter-spacing:0.05em}
+.exp-company{font-size:12px;color:var(--tmid);margin-bottom:10px}
+.exp-points{list-style:none}
+.exp-points li{font-size:12px;color:var(--tmid);padding:4px 0 4px 16px;position:relative;line-height:1.55}
+.exp-points li::before{content:'—';position:absolute;left:0;color:var(--burg-p);font-size:10px;top:5px}
+
+.edu-section { margin-top: 8px; }
+
+.edu-item {
+  display: flex;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--blush-m);
+}
+
+.edu-year {
+  font-size: 12px;
+  color: var(--tlight);
+  min-width: 90px;
+  font-style: italic;
+}
+
+.edu-deg {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.edu-school {
+  font-size: 12px;
+  color: var(--tmid);
+}
+
+/* ── PROCESS ── */
+#process{background:var(--blush-l)}
+.process-intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:64px}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.process-card{
+  background:#fff;border:1px solid var(--blush-m);
+  border-radius:16px;padding:28px 22px;transition:transform 0.2s
+}
+.process-card:hover{transform:translateY(-4px)}
+.process-card.active{background:var(--burg);border-color:var(--burg)}
+.pnum{
+  font-family:'Playfair Display',serif;font-size:48px;font-weight:300;
+  color:var(--blush-m);line-height:1;margin-bottom:14px
+}
+.process-card.active .pnum{color:rgba(255,255,255,0.2)}
+.ptitle{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:var(--dark);margin-bottom:10px}
+.process-card.active .ptitle{color:var(--blush)}
+.pitems{list-style:none}
+.pitems li{font-size:11px;color:var(--tmid);padding:3px 0 3px 12px;position:relative;line-height:1.5}
+.pitems li::before{content:'—';position:absolute;left:0;color:var(--burg-p);font-size:9px;top:4px}
+.process-card.active .pitems li{color:rgba(242,212,217,0.7)}
+.process-card.active .pitems li::before{color:var(--blush-m)}
+
+/* ── SERVICES ── */
+#services{background:var(--dark);padding:100px 64px}
+#services .eyebrow{color:var(--burg-p)}
+#services .eyebrow::before{background:var(--burg-p)}
+#services .section-title{color:var(--blush-l)}
+#services .section-sub{color:rgba(176,128,144,0.85)}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:56px}
+.srv-card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(196,99,122,0.15);
+  border-radius:16px;padding:30px 26px;position:relative;
+  transition:border-color 0.2s
+}
+.srv-card:hover{border-color:rgba(196,99,122,0.4)}
+.srv-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--burg-p);border-radius:3px 0 0 3px}
+.srv-num{font-family:'Playfair Display',serif;font-size:44px;color:rgba(196,99,122,0.18);line-height:1;margin-bottom:14px}
+.srv-name{font-size:16px;font-weight:500;color:var(--blush);margin-bottom:8px}
+.srv-desc{font-size:12px;color:rgba(176,128,144,0.85);line-height:1.7;margin-bottom:14px}
+.srv-list{list-style:none}
+.srv-list li{font-size:11px;color:rgba(242,212,217,0.35);padding:3px 0 3px 14px;position:relative}
+.srv-list li::before{content:'✦';position:absolute;left:0;font-size:7px;color:var(--burg-p);top:5px}
+.certs-row{border-top:1px solid rgba(196,99,122,0.12);padding-top:40px}
+.certs-heading{font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(196,99,122,0.4);margin-bottom:16px}
+.certs-wrap{display:flex;flex-wrap:wrap;gap:10px}
+.cert-pill{
+  font-size:11px;padding:7px 16px;
+  border:1px solid rgba(196,99,122,0.2);border-radius:100px;
+  color:rgba(242,212,217,0.55);display:flex;align-items:center;gap:7px
+}
+.cert-pill::before{content:'◈';color:var(--burg-p);font-size:9px}
+
+/* ── CONTACT ── */
+#contact{
+  display:grid;grid-template-columns:1fr 1fr;
+  min-height:90vh;background:var(--burg)
+}
+.contact-left{padding:100px 64px;display:flex;flex-direction:column;justify-content:center}
+.contact-h{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,4vw,52px);font-weight:400;
+  color:var(--blush);line-height:1.15;margin-bottom:18px
+}
+.contact-h em{font-style:italic}
+.contact-sub{font-size:14px;color:rgba(242,212,217,0.6);line-height:1.75;margin-bottom:36px;max-width:360px}
+.contact-links{margin-bottom:36px}
+.contact-link{
+  display:flex;align-items:center;gap:14px;
+  padding:13px 0;border-bottom:1px solid rgba(242,212,217,0.1);
+  font-size:13px;color:rgba(242,212,217,0.7);text-decoration:none;transition:color 0.2s
+}
+.contact-link:hover{color:var(--blush)}
+.link-icon{
+  width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,0.07);border:1px solid rgba(242,212,217,0.15);
+  display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0
+}
+.social-row{display:flex;gap:10px}
+.social-btn{
+  width:38px;height:38px;border-radius:50%;
+  border:1px solid rgba(242,212,217,0.22);
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:500;color:var(--blush);text-decoration:none;transition:background 0.2s
+}
+.social-btn:hover{background:rgba(255,255,255,0.1)}
+.contact-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 56px;
+}
+
+.contact-card {
+  background: rgba(255,255,255,0.05);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 380px;
+  width: 100%;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.contact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: var(--blush);
+  margin-bottom: 10px;
+}
+
+.contact-text {
+  font-size: 13px;
+  color: rgba(242,212,217,0.7);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-btn {
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+.contact-btn.primary {
+  background: var(--blush);
+  color: var(--burg);
+}
+
+.contact-btn.secondary {
+  border: 1px solid var(--blush);
+  color: var(--blush);
+}
+
+.contact-btn.ghost {
+  color: rgba(242,212,217,0.7);
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px);
+}
+
+
+.social-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.08);
+  color: var(--blush);
+  font-size: 16px;
+
+  transition: all 0.25s ease;
+}
+
+.social-btn:hover {
+  background: var(--blush);
+  color: var(--burg);
+  transform: translateY(-2px);
+}
+
+/* ── FOOTER ── */
+footer{
+  background:#1a0d10;padding:22px 64px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px
+}
+.footer-logo{font-family:'Playfair Display',serif;font-size:14px;color:rgba(242,212,217,0.35)}
+.footer-copy{font-size:10px;color:rgba(242,212,217,0.2);letter-spacing:0.08em}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .nav{padding:0 20px}
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero-left{padding:48px 28px}
+  .hero-right{min-height:50vh}
+  .section{padding:60px 24px}
+  .projects,.services-grid,.process-grid,.about-grid,.process-intro{grid-template-columns:1fr}
+  #contact{grid-template-columns:1fr}
+  .contact-left,.contact-right{padding:48px 24px}
+  .about-sidebar{position:relative;top:0}
+  footer{padding:20px 24px}
+  #more-works{padding:60px 24px}
+  .mw-poster-grid{grid-template-columns:repeat(2,1fr)}
+  .mw-ui-grid{grid-template-columns:1fr}
+  .mw-ui-card.featured{grid-column:span 1}
+  .mw-brand-grid{grid-template-columns:1fr}
+  .mw-behance-cta{flex-direction:column;text-align:center}
+  .mw-behance-stats{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<div class="nav">
+  <a href="#hero" class="nav-logo">Mithali Kunder</a>
+  <div class="nav-links">
+    <a href="#about">About Me</a>
+    <a href="#work">Work</a>
+    <a href="#more-works">Gallery</a>
+    <a href="#process">Process</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <a href="https://drive.google.com/file/d/1qVxQrZndxd2W8nDFeWjAeWfyO6f3tKMW/view?usp=sharing" download class="nav-btn primary">Resume ↓</a>
+    <div class="nav-badge">Available for Work</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">UX/UI Designer · Product Design · User Research & Prototyping</div>
+    <h1>Designing user-centered products that solve real problems.</h1>
+    <p class="hero-sub">
+      I use research, strategy, and intuitive design to reduce user friction and create meaningful digital experiences.
+    </p>
+    <div class="hero-btns">
+      <a href="#work" class="btn">View My Work</a>
+      <a href="#contact" class="btn-ghost">Reach out</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="stripes">
+      <div class="stripe"></div><div class="stripe"></div><div class="stripe"></div>
+      <div class="stripe"></div><div class="stripe"></div><div class="stripe"></div>
+      <div class="stripe"></div><div class="stripe"></div><div class="stripe"></div>
+      <div class="stripe"></div><div class="stripe"></div><div class="stripe"></div>
+    </div>
+    <div class="hero-portfolio">Portfolio</div>
+    <div class="hero-stats">
+      <div class="stat-box">
+        <div class="stat-n">5+</div>
+        <div class="stat-l">Projects</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-n">6 Months</div>
+        <div class="stat-l">Internship</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-n">MCA</div>
+        <div class="stat-l">MIT Manipal</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="about-grid">
+    <div class="about-sidebar">
+      <div class="avatar">MK</div>
+      <div class="about-name">Mithali Kunder</div>
+      <div class="about-role">UX / UI Designer</div>
+      <div class="contact-row"><div class="c-icon">@</div>mithali.kunder8@gmail.com</div>
+      <div class="contact-row"><div class="c-icon">✆</div>+91-7483959076</div>
+      <div class="contact-row"><div class="c-icon">◈</div>Udupi, Karnataka, India</div>
+      <div class="skills-heading">Core Skills</div>
+      <div class="skills-tags">
+        <span>UX Design</span><span>UI Design</span><span>Wireframing</span>
+        <span>Prototyping</span><span>User Research</span><span>Design Systems</span>
+        <span>Interaction Design</span><span>Frontend Basics</span>
+      </div>
+    </div>
+
+    <div class="about-main">
+      <div class="eyebrow">About Me</div>
+      <h2 class="section-title">Designing <em>with</em><br>intention &amp; care</h2>
+      <p class="about-bio">
+        I'm a creative technologist combining UX design, frontend understanding, and AI-assisted workflows to build user-centric digital products. I translate user insights and business requirements into intuitive interfaces, scalable design systems, and data-informed product experiences.
+      </p>
+      <div class="stats-row">
+        <div class="astat"><div class="astat-n">5+</div><div class="astat-l">Projects</div></div>
+        <div class="astat"><div class="astat-n">6</div><div class="astat-l">Months Exp.</div></div>
+        <div class="astat"><div class="astat-n">5+</div><div class="astat-l">Certifications</div></div>
+      </div>
+      <div class="eyebrow" style="margin-bottom:12px">Tools & Technologies</div>
+      <div class="tools-wrap">
+        <!-- DESIGN -->
+<span class="tool-pill">Figma</span>
+<span class="tool-pill">Adobe Photoshop</span>
+<span class="tool-pill">Adobe Illustrator</span>
+<span class="tool-pill">CorelDRAW</span>
+<span class="tool-pill">Canva</span>
+<span class="tool-pill">Framer</span>
+
+<!-- FRONTEND -->
+<span class="tool-pill">HTML / CSS</span>
+<span class="tool-pill">Bootstrap</span>
+<span class="tool-pill">JavaScript (Basic)</span>
+
+<!-- DATA -->
+<span class="tool-pill">Power BI</span>
+<span class="tool-pill">Data Analysis (Basic)</span>
+
+<!-- AI -->
+<span class="tool-pill">ChatGPT</span>
+<span class="tool-pill">Claude AI</span>
+      </div>
+      <div class="eyebrow" style="margin-bottom:12px">Experience</div>
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">Web Developer Intern</div>
+          <div class="exp-period">Feb 2025 – Aug 2025</div>
+        </div>
+        <div class="exp-company">Udupi Web Solution, Karnataka</div>
+        <ul class="exp-points">
+          <li>Designed intuitive UI for employee and HR dashboards, improving workflow clarity.</li>
+          <li>Enhanced usability through better layout, hierarchy, and navigation patterns.</li>
+          <li>Used AI tools to speed up design exploration and iterations.</li>
+        </ul>
+      </div>
+      <div class="eyebrow" style="margin-top:32px;margin-bottom:12px">Education</div>
+      <div class="edu-section">
+        <div class="edu-item">
+          <div class="edu-year">2023 – 2025</div>
+          <div>
+            <div class="edu-deg">Master of Computer Applications (MCA)</div>
+            <div class="edu-school">Manipal Institute of Technology</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2020 – 2023</div>
+          <div>
+            <div class="edu-deg">Bachelor of Computer Applications (BCA)</div>
+            <div class="edu-school">MGM College, Udupi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK — Case Studies -->
+<section id="work" class="section" style="background:var(--blush-l);max-width:100%;padding:100px 64px">
+  <div class="work-header">
+    <div>
+      <div class="eyebrow">Selected Work</div>
+      <h2 class="section-title">Case <em>Studies</em></h2>
+    </div>
+  </div>
+
+  <div class="projects">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <div class="card-thumb ct1">
+        <img src="img/Screenshot 2026-03-31 103517.png" alt="Mood-Based Food App UI" class="thumb-img">
+        <div class="thumb-badge">UX Case Study</div>
+      </div>
+      <div class="card-body">
+        <h3>Mood-Based Food Ordering App</h3>
+        <div class="card-type">Mobile App · UX Research · UI Design</div>
+        <p>Designed a mood-based food discovery experience that helps users decide what to eat faster by aligning recommendations with emotional context.</p>
+        <div class="tags">
+          <span>UX Research</span><span>Figma</span><span>Prototyping</span><span>User Flows</span>
+        </div>
+        <div class="case-study">
+          <div class="cs-row"><div class="cs-label">Problem</div><div class="cs-text">Users feel overwhelmed choosing food — too many options, endless scrolling, and decision fatigue.</div></div>
+          <div class="cs-row"><div class="cs-label">Research</div><div class="cs-text">Users choose food based on mood rather than categories.</div></div>
+          <div class="cs-row"><div class="cs-label">Solution</div><div class="cs-text">Introduced mood-based filtering with personalized recommendations.</div></div>
+          <div class="cs-row"><div class="cs-label">Outcome</div><div class="cs-text">Faster decisions and reduced friction.</div></div>
+        </div>
+        <div class="case-actions">
+          <a href="https://www.notion.so/Mood-Based-Food-Ordering-App-33218ab332e6806cb9e0e762c853a6d8?source=copy_link" class="case-btn primary">View Case Study →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+      <div class="card-thumb ct2">
+        <div class="thumb-badge">Internship Project</div>
+      </div>
+      <div class="card-body">
+        <h3>Work Process Manager System</h3>
+        <div class="card-type">Website · HR Dashboard · Design + Development</div>
+        <p>Designed and developed a workflow system to help HR teams track tasks and reduce miscommunication.</p>
+        <div class="tags">
+          <span>UX Design</span><span>Dashboard Design</span><span>Task Management</span><span>Frontend Dev</span><span>Laravel</span><span>MySQL</span>
+        </div>
+        <div class="case-study">
+          <div class="cs-row"><div class="cs-label">Problem</div><div class="cs-text">No centralized task tracking system.</div></div>
+          <div class="cs-row"><div class="cs-label">Approach</div><div class="cs-text">Structured task hierarchy and improved navigation.</div></div>
+          <div class="cs-row"><div class="cs-label">Solution</div><div class="cs-text">Built role-based dashboards using Laravel and modern UI.</div></div>
+          <div class="cs-row"><div class="cs-label">Outcome</div><div class="cs-text">Improved workflow clarity and efficiency.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <div class="card-thumb ct3">
+        <img src="img/img2.png" alt="Wellness Website UI" class="thumb-img">
+        <div class="thumb-badge">Web Design</div>
+      </div>
+      <div class="card-body">
+        <h3>Bare Muse Wellness Website</h3>
+        <div class="card-type">Web · UX/UI Design · Branding</div>
+        <p>Designed a calming wellness website with intuitive navigation and storytelling.</p>
+        <div class="tags">
+          <span>Figma</span><span>UX Design</span><span>Branding</span><span>UX Writing</span>
+        </div>
+        <div class="case-study">
+          <div class="cs-row"><div class="cs-label">Goal</div><div class="cs-text">Create a calming, easy-to-use experience.</div></div>
+          <div class="cs-row"><div class="cs-label">Solution</div><div class="cs-text">Clean navigation and soft visual hierarchy.</div></div>
+          <div class="cs-row"><div class="cs-label">Outcome</div><div class="cs-text">Improved engagement and comfort.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+      <div class="card-thumb ct4">
+        <img src="img/img1.png" alt="Jewellery E-commerce UI" class="thumb-img">
+        <div class="thumb-badge">E-Commerce</div>
+      </div>
+      <div class="card-body">
+        <h3>Tira Jewellery E-Commerce</h3>
+        <div class="card-type">Web · UX/UI Design · Frontend Development</div>
+        <p>Designed a luxury e-commerce experience focused on trust and visual clarity.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span>
+        </div>
+        <div class="case-study">
+          <div class="cs-row"><div class="cs-label">Challenge</div><div class="cs-text">Users need trust before purchasing high-value items.</div></div>
+          <div class="cs-row"><div class="cs-label">Solution</div><div class="cs-text">High-end visuals and simplified checkout flow.</div></div>
+          <div class="cs-row"><div class="cs-label">Outcome</div><div class="cs-text">Seamless and confidence-driven experience.</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     MORE WORKS — Creative Gallery
+══════════════════════════════════════════ -->
+<section id="more-works">
+
+  <div class="mw-header">
+    <div class="mw-header-left">
+      <div class="eyebrow">Creative Portfolio</div>
+      <h2 class="section-title">More <em>Works</em></h2>
+      <p style="font-size:14px;color:var(--tmid);margin-top:4px">Posters · UI Screens · Branding · Visual Design</p>
+    </div>
+    <div class="mw-filters">
+      <button class="mw-filter-btn active" onclick="filterWorks('all',this)">All Works</button>
+      <button class="mw-filter-btn" onclick="filterWorks('poster',this)">Poster Design</button>
+      <button class="mw-filter-btn" onclick="filterWorks('ui',this)">UI Design</button>
+      <button class="mw-filter-btn" onclick="filterWorks('branding',this)">Branding</button>
+    </div>
+  </div>
+
+  <!-- ── SECTION 1: POSTER DESIGN ── -->
+  <div class="mw-category" data-cat="poster">
+    <div class="mw-cat-label">
+      <span class="mw-cat-title">Poster Design</span>
+      <div class="mw-cat-line"></div>
+      <span class="mw-cat-count">6 Works</span>
+    </div>
+
+    <div class="mw-poster-grid">
+
+      <!-- Tulunadu Tales — TALL featured -->
+      <div class="mw-poster tall" style="grid-row:span 2">
+        <img src="poster/image2.png" alt="The Tulunadu Tales" class="mw-poster-img" style="min-height:440px;object-fit:cover"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="mw-poster-bg" style="display:none;min-height:440px;background:linear-gradient(160deg,#1a3a2a 0%,#0d2218 60%,#061410 100%)">
+          <div style="text-align:center;padding:28px">
+            <div style="font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(255,210,140,0.5);margin-bottom:12px">Stories from the Coast</div>
+            <div style="font-family:'Playfair Display',serif;font-size:40px;font-style:italic;color:#e8d5a0;line-height:1.1">The<br>Tulunadu<br>Tales</div>
+            <div style="width:40px;height:2px;background:rgba(255,210,140,0.4);margin:16px auto"></div>
+            <div style="font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,210,140,0.4)">Heart of Tulu Nadu</div>
+          </div>
+        </div>
+        <div class="mw-cat-badge">Cultural · Editorial</div>
+        <div class="mw-poster-overlay">
+          <div class="mw-poster-info">
+            <h4>The Tulunadu Tales</h4>
+            <span>Cultural Editorial Poster · Typography</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coffee Poster -->
+      <div class="mw-poster">
+        <img src="poster/CoffePoster (1).jpg" alt="Premium Coffee House" class="mw-poster-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="mw-poster-bg" style="display:none;background:linear-gradient(135deg,#2c1a10 0%,#1a0d06 100%);min-height:200px">
+          <div style="text-align:center;padding:20px">
+            <div style="font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:#d4a96a">Brewed<br>with Soul</div>
+            <div style="font-size:9px;letter-spacing:0.2em;color:rgba(212,169,106,0.5);margin-top:8px;text-transform:uppercase">Handcrafted Every Cup</div>
+          </div>
+        </div>
+        <div class="mw-cat-badge">F&B · Poster</div>
+        <div class="mw-poster-overlay">
+          <div class="mw-poster-info">
+            <h4>Premium Coffee House</h4>
+            <span>Poster Design · Canva / Figma</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Victoria's Secret -->
+      <div class="mw-poster">
+        <img src="poster/Post1.png" alt="Victoria's Secret Love Spell" class="mw-poster-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="mw-poster-bg" style="display:none;background:linear-gradient(135deg,#4a1060 0%,#1a0030 100%);min-height:200px">
+          <div style="text-align:center;padding:20px">
+            <div style="font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:#e8c4f0">Victoria's Secret<br><em>Love Spell</em></div>
+          </div>
+        </div>
+        <div class="mw-cat-badge">Fragrance · Brand</div>
+        <div class="mw-poster-overlay">
+          <div class="mw-poster-info">
+            <h4>Victoria's Secret Love Spell</h4>
+            <span>Brand Poster · Photoshop</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Headphone Poster -->
+      <div class="mw-poster">
+        <img src="poster/Post2.png" alt="Hammer Bluetooth Headphone" class="mw-poster-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="mw-poster-bg" style="display:none;background:linear-gradient(135deg,#1a2a40 0%,#0d1a2c 100%);min-height:200px">
+          <div style="text-align:center;padding:20px">
+            <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(140,180,220,0.6);margin-bottom:8px">Hammer Bluetooth</div>
+            <div style="font-family:'Playfair Display',serif;font-size:20px;color:#8cb4dc">Headphone</div>
+            <div style="font-size:9px;color:rgba(140,180,220,0.4);margin-top:6px">Deep Bass · 50 Ohms · 400 Playtime</div>
+          </div>
+        </div>
+        <div class="mw-cat-badge">Tech · Product Ad</div>
+        <div class="mw-poster-overlay">
+          <div class="mw-poster-info">
+            <h4>Hammer Bluetooth Headphone</h4>
+            <span>Product Ad · Canva</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admissions Poster -->
+      <div class="mw-poster">
+        <img src="poster/Poster - Admissions Open 2026–27!.png" alt="Admissions Open 2026-27" class="mw-poster-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="mw-poster-bg" style="display:none;background:linear-gradient(135deg,#e8f4ff 0%,#c8e4ff 100%);min-height:200px">
+          <div style="text-align:center;padding:20px">
+            <div style="font-family:'Playfair Display',serif;font-size:22px;color:#1a3a6a;font-weight:500">Admissions<br>Open 2026–27!</div>
+            <div style="font-size:10px;color:#3a6a9a;margin-top:8px">Enroll your child in joyful learning</div>
+          </div>
+        </div>
+        <div class="mw-cat-badge">Education · Event</div>
+        <div class="mw-poster-overlay">
+          <div class="mw-poster-info">
+            <h4>Admissions Open 2026–27</h4>
+            <span>Event Poster · Canva</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rudraksha -->
+      <div class="mw-poster">
+        <img src="poster/image1.png" alt="5 Mukhi Rudraksha" class="mw-poster-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="mw-poster-bg" style="display:none;background:linear-gradient(135deg,#2c1a0a 0%,#1a0d04 100%);min-height:200px">
+          <div style="text-align:center;padding:20px">
+            <div style="font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:rgba(200,160,100,0.5);margin-bottom:8px">Discovering Rudraksha</div>
+            <div style="font-family:'Playfair Display',serif;font-size:20px;color:#c8a064;font-style:italic">5 Mukhi<br>Rudraksha</div>
+          </div>
+        </div>
+        <div class="mw-cat-badge">Spiritual · Product</div>
+        <div class="mw-poster-overlay">
+          <div class="mw-poster-info">
+            <h4>5 Mukhi Rudraksha</h4>
+            <span>Product Poster · Canva</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── SECTION 2: UI DESIGN SCREENS ── -->
+  <div class="mw-category" data-cat="ui">
+    <div class="mw-cat-label">
+      <span class="mw-cat-title">UI Design Screens</span>
+      <div class="mw-cat-line"></div>
+      <span class="mw-cat-count">1 Works</span>
+    </div>
+
+    <div class="mw-ui-grid">
+
+      <!-- Vacation Site -->
+      <div class="mw-ui-card">
+        <div class="mw-ui-thumb">
+          <img src="poster/Frame2.jpg" alt="StayVacation Site" class="mw-ui-thumb-img"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="mw-ui-thumb-bg" style="display:none;background:linear-gradient(135deg,#1a2a3a 0%,#0d1a2c 100%)">
+            <span style="color:rgba(140,180,220,0.2)">Stay</span>
+          </div>
+          <div class="mw-cat-badge" style="position:absolute;top:12px;left:12px">Travel · Web</div>
+        </div>
+        <div class="mw-ui-body">
+          <h4>StayVacation Site</h4>
+          <div class="mw-ui-type">Web UI · Figma</div>
+          <div class="mw-ui-desc">Luxury travel booking experience with aspirational photography and frictionless search.</div>
+        </div>
+      </div>
+
+
+      
+    </div>
+  </div>
+
+  <!-- ── SECTION 3: BRANDING & VISUAL DESIGN ── -->
+  <div class="mw-category" data-cat="branding">
+    <div class="mw-cat-label">
+      <span class="mw-cat-title">Branding & Visual Design</span>
+      <div class="mw-cat-line"></div>
+      <span class="mw-cat-count">3 Works</span>
+    </div>
+
+    <div class="mw-brand-grid">
+
+      <!-- Burgundy Essence — Wide featured -->
+      <div class="mw-brand-card" style="min-height:280px">
+        <img src="poster/Cover (3).png" alt="Burgundy Essence" class="mw-brand-card-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="mw-brand-card-bg" style="display:none;background:linear-gradient(160deg,var(--burg) 0%,#2a0a14 100%)">
+          <div style="padding:28px;position:absolute;top:20px;left:24px">
+            <div style="font-size:9px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(242,212,217,0.4);margin-bottom:10px">Timeless Luxury Collection</div>
+            <div style="font-family:'Playfair Display',serif;font-size:32px;font-style:italic;color:var(--blush)">Burgundy<br>Essence</div>
+          </div>
+        </div>
+        <div class="mw-brand-info">
+          <h4>Burgundy Essence</h4>
+          <span>Luxury Brand · Visual Identity</span>
+        </div>
+      </div>
+
+      <!-- Caru's Closet -->
+      <div class="mw-brand-card">
+        <img src="poster/Poster - Charu's Closet Sarees for You.png" alt="Charu's Closet" class="mw-brand-card-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="mw-brand-card-bg" style="display:none;background:linear-gradient(160deg,#8b3a1a 0%,#5a1a06 100%)">
+          <div style="padding:20px;position:absolute;top:16px;left:20px">
+            <div style="font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,220,180,0.5);margin-bottom:8px">Indian Fashion</div>
+            <div style="font-family:'Playfair Display',serif;font-size:24px;color:#ffdcb4;font-style:italic">Charu's<br>Closet</div>
+          </div>
+        </div>
+        <div class="mw-brand-info">
+          <h4>Charu's Closet</h4>
+          <span>Fashion Brand · Poster</span>
+        </div>
+      </div>
+
+      <!-- Ironedge Fitness -->
+      <div class="mw-brand-card">
+        <img src="poster/image.png" alt="Ironedge Fitness" class="mw-brand-card-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="mw-brand-card-bg" style="display:none;background:linear-gradient(160deg,#1a1a2c 0%,#0d0d1a 100%)">
+          <div style="padding:20px;position:absolute;top:16px;left:20px">
+            <div style="font-size:9px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(255,180,60,0.5);margin-bottom:8px">It's not too late</div>
+            <div style="font-family:'Playfair Display',serif;font-size:20px;color:#ffb43c;letter-spacing:0.05em">IRONEDGE<br>FITNESS</div>
+          </div>
+        </div>
+        <div class="mw-brand-info">
+          <h4>Ironedge Fitness</h4>
+          <span>Fitness Brand · Ad Design</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Second row for remaining branding -->
+    <div class="mw-brand-grid" style="margin-top:16px;grid-template-columns:1fr 1fr 2fr">
+
+      </div>
+
+  <!-- ── BEHANCE CTA ── -->
+  <div class="mw-behance-cta">
+    <div class="mw-behance-text">
+      <h3>See everything on Behance</h3>
+      <p>173 project views · 8 appreciations · More works added regularly</p>
+    </div>
+    <div class="mw-behance-stats">
+      <div class="mw-bstat">
+        <div class="mw-bstat-n">173</div>
+        <div class="mw-bstat-l">Views</div>
+      </div>
+      <div class="mw-bstat">
+        <div class="mw-bstat-n">8</div>
+        <div class="mw-bstat-l">Appreciations</div>
+      </div>
+      <div class="mw-bstat">
+        <div class="mw-bstat-n">20+</div>
+        <div class="mw-bstat-l">Projects</div>
+      </div>
+    </div>
+    <a href="https://www.behance.net/mithalikunder" target="_blank" class="mw-behance-btn">
+      View Behance Profile →
+    </a>
+  </div>
+
+</section>
+
+
+
+<!-- PROCESS -->
+<section id="process" class="section" style="background:var(--blush-l);max-width:100%;padding:100px 64px">
+  <div class="process-intro">
+    <div>
+      <div class="eyebrow">How I Work</div>
+      <h2 class="section-title">My Design <em>Process</em></h2>
+    </div>
+    <p class="section-sub" style="margin-bottom:0">Every project follows a research-backed, iterative approach combining user empathy with strategic thinking to create solutions that are beautiful and genuinely effective.</p>
+  </div>
+  <div class="process-grid">
+    <div class="process-card active">
+      <div class="pnum">01</div>
+      <div class="ptitle">Understand</div>
+      <ul class="pitems">
+        <li>Talk to users</li><li>Understand the problem</li>
+        <li>Look at similar products</li><li>Identify key pain points</li>
+      </ul>
+    </div>
+    <div class="process-card">
+      <div class="pnum">02</div>
+      <div class="ptitle">Plan</div>
+      <ul class="pitems">
+        <li>Define user needs</li><li>Set clear goals</li>
+        <li>Create simple flows</li><li>Decide structure</li>
+      </ul>
+    </div>
+    <div class="process-card active">
+      <div class="pnum">03</div>
+      <div class="ptitle">Design</div>
+      <ul class="pitems">
+        <li>Create wireframes</li><li>Design clean UI</li>
+        <li>Build prototypes</li><li>Focus on usability</li>
+      </ul>
+    </div>
+    <div class="process-card">
+      <div class="pnum">04</div>
+      <div class="ptitle">Improve</div>
+      <ul class="pitems">
+        <li>Test with users</li><li>Fix issues</li>
+        <li>Refine design</li><li>Support development</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--dark);padding:100px 64px">
+  <div class="eyebrow">What I Offer</div>
+  <h2 class="section-title" style="color:var(--blush-l)">Design <em>Services</em></h2>
+  <p class="section-sub">From early stage research to polished pixel-perfect handoffs — end-to-end design services tailored to your product.</p>
+  <div class="services-grid">
+    <div class="srv-card">
+      <div class="srv-num">01</div>
+      <div class="srv-name">UX Research &amp; Strategy</div>
+      <p class="srv-desc">Deep user research, journey mapping, and strategic decisions that align your product with real user needs and business goals.</p>
+      <ul class="srv-list"><li>User interviews &amp; surveys</li><li>Personas &amp; journey maps</li><li>Usability testing reports</li><li>Competitive analysis</li></ul>
+    </div>
+    <div class="srv-card">
+      <div class="srv-num">02</div>
+      <div class="srv-name">UI Design &amp; Design Systems</div>
+      <p class="srv-desc">Polished, high-fidelity interfaces and scalable design systems built in Figma — consistent, accessible, developer ready.</p>
+      <ul class="srv-list"><li>High-fidelity screen designs</li><li>Component libraries</li><li>Design tokens &amp; guidelines</li><li>Responsive layouts</li></ul>
+    </div>
+    <div class="srv-card">
+      <div class="srv-num">03</div>
+      <div class="srv-name">Prototyping &amp; Interaction</div>
+      <p class="srv-desc">Interactive Figma prototypes that bring designs to life for user testing, presentations, and developer clarity.</p>
+      <ul class="srv-list"><li>Clickable Figma prototypes</li><li>Interaction design</li><li>Micro-interactions</li><li>User flow documentation</li></ul>
+    </div>
+    <div class="srv-card">
+      <div class="srv-num">04</div>
+      <div class="srv-name">Visual &amp; Brand Design</div>
+      <p class="srv-desc">Visual identity, brand storytelling, and presentation design that communicates your brand's essence with clarity and elegance.</p>
+      <ul class="srv-list"><li>Brand identity design</li><li>Typography &amp; color systems</li><li>Presentation design</li><li>Marketing collateral</li></ul>
+    </div>
+  </div>
+  <div class="certs-row">
+    <div class="certs-heading">Certifications</div>
+    <div class="certs-wrap">
+      <span class="cert-pill">Figma UI/UX Design Bootcamp</span>
+      <span class="cert-pill">UX Portfolio Development</span>
+      <span class="cert-pill">Generative AI Workshop</span>
+      <span class="cert-pill">Google Project Management</span>
+      <span class="cert-pill">Deloitte Data Analytics Simulation</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="display:grid;grid-template-columns:1fr 1fr;min-height:90vh;background:var(--burg)">
+  <div class="contact-left">
+    <div class="eyebrow" style="color:rgba(196,99,122,0.55)">Get In Touch</div>
+    <h2 class="contact-h">Let's <em>create</em><br>something<br>beautiful.</h2>
+    <p class="contact-sub">Open to freelance projects, internships, and full-time opportunities.</p>
+    <div class="contact-links">
+      <a href="mailto:mithali.kunder8@gmail.com" class="contact-link">
+        <div class="link-icon">@</div>mithali.kunder8@gmail.com
+      </a>
+      <a href="tel:+917483959076" class="contact-link">
+        <div class="link-icon">✆</div>+91-7483959076
+      </a>
+      <div class="contact-link">
+        <div class="link-icon">◈</div>Udupi, Karnataka, India
+      </div>
+    </div>
+    <div class="social-row">
+  <a href="https://www.linkedin.com/in/mithali-kunder" target="_blank" class="social-btn">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+
+  <a href="https://www.behance.net/mithalikunder" target="_blank" class="social-btn">
+    <i class="fab fa-behance"></i>
+  </a>
+
+  <a href="https://github.com/Mithali123" target="_blank" class="social-btn">
+    <i class="fab fa-github"></i>
+  </a>
+</div>
+  </div>
+  <div class="contact-right">
+    <div class="contact-card">
+      <div class="contact-title">Quick Connect</div>
+      <p class="contact-text">The fastest way to reach me is through email or LinkedIn. I usually respond within 24 hours.</p>
+      <div class="contact-actions">
+        <a href="mailto:mithali.kunder8@gmail.com" class="contact-btn primary">Email Me →</a>
+        <a href="https://drive.google.com/file/d/1qVxQrZndxd2W8nDFeWjAeWfyO6f3tKMW/view?usp=sharing" download class="contact-btn secondary">Download Resume ↓</a>
+        <a href="https://www.linkedin.com/in/mithali-kunder" class="contact-btn ghost">View LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Mithali Kunder — UX/UI Designer</div>
+</footer>
+
+<script>
+/* Nav active state */
+const links = document.querySelectorAll('.nav a[href^="#"]');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      links.forEach(l => l.style.color = 'rgba(242,212,217,0.65)');
+      const id = e.target.id || e.target.closest('[id]')?.id;
+      const active = document.querySelector(`.nav a[href="#${id}"]`);
+      if(active) active.style.color = '#F2D4D9';
+    }
+  });
+}, {threshold: 0.4});
+document.querySelectorAll('[id]').forEach(s => observer.observe(s));
+
+/* Category filter */
+function filterWorks(cat, btn) {
+  document.querySelectorAll('.mw-filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.mw-category').forEach(section => {
+    if (cat === 'all') {
+      section.style.display = 'block';
+    } else {
+      section.style.display = section.dataset.cat === cat ? 'block' : 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>
