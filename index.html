@@ -10,6 +10,29 @@
 </head>
 <body>
 
+  <!-- CURTAIN INTRO -->
+  <div class="curtain" id="curtain">
+    <div class="curtain-inner">
+      <div class="curtain-pre">UX/UI Designer</div>
+<div class="curtain-name">Mithali<br><em>Kunder</em></div>
+<div class="curtain-rule"></div>
+<div class="curtain-sub">
+Crafting accessible and user-centered digital products.
+</div>
+    </div>
+    <div class="curtain-hint">
+      <div class="curtain-mouse"></div>
+      <div class="curtain-hint-label">Explore My Work ↓</div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-bracket" id="cursorBracket">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
   <!-- NAVIGATION -->
   <nav class="nav">
     <a href="#hero" class="nav-logo">Mithali Kunder</a>
@@ -22,10 +45,10 @@
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-actions">
-      <a href="https://drive.google.com/file/d/1Lq6xp5tqYJKctfqUTJVkUIYFSyJRTgDX/view?usp=sharing" download class="btn-resume">
-        <i class="fas fa-file-alt"></i> Resume ↓
+      <a href="https://drive.google.com/file/d/1NsQtZW8BXOlz8SROMjiR48pqBlE1gF7L/view?usp=sharing" download class="btn-resume">
+        <i class="fas fa-file-alt"></i> <span>Resume ↓</span>
       </a>
-      <div class="nav-badge">Open to Opportunities</div>
+      <div class="nav-badge" style="padding-left: 24px;">Open to Opportunities</div>
     </div>
   </nav>
 
@@ -42,6 +65,14 @@
     </div>
     <div class="hero-right">
       <div class="hero-bg-glow"></div>
+
+      <!-- Floating particles -->
+      <div class="hero-particle" style="width:60px;height:60px;left:10%;animation-duration:8s;animation-delay:0s;"></div>
+      <div class="hero-particle" style="width:30px;height:30px;left:40%;animation-duration:11s;animation-delay:2s;"></div>
+      <div class="hero-particle" style="width:80px;height:80px;left:70%;animation-duration:9s;animation-delay:1s;"></div>
+      <div class="hero-particle" style="width:20px;height:20px;left:55%;animation-duration:13s;animation-delay:3s;"></div>
+      <div class="hero-particle" style="width:45px;height:45px;left:25%;animation-duration:10s;animation-delay:4s;"></div>
+
       <div class="hero-image-wrapper">
         <img src="img/download (38).jpg" class="hero-project-preview" alt="Mithali Kunder">
       </div>
@@ -56,7 +87,7 @@
   <!-- ABOUT SECTION -->
   <section id="about" class="section">
     <div class="about-grid">
-      <div class="about-sidebar">
+      <div class="about-sidebar" data-reveal="left">
         <div class="avatar">MK</div>
         <div class="about-name">Mithali Kunder</div>
         <div class="about-role">UX / UI Designer</div>
@@ -66,15 +97,15 @@
         <div class="contact-row"><div class="c-icon">◈</div>Udupi, Karnataka, India</div>
       </div>
       <div class="about-main">
-        <div class="eyebrow">About Me</div>
-        <h2 class="section-title">Designing <em>with</em><br>intention &amp; care</h2>
-        <p class="about-bio">I design intuitive interfaces and user flows for digital products, focusing on clarity, structure, and usability. I combine UX thinking with frontend awareness and AI tools to explore ideas quickly, refine layouts, and improve product experiences through iteration.</p>
-        <div class="stats-row">
+        <div class="eyebrow" data-reveal="fade">About Me</div>
+        <h2 class="section-title" data-reveal="pop">Designing <em>with</em><br>intention &amp; care</h2>
+        <p class="about-bio" data-reveal="fade" data-delay="2">I design intuitive interfaces and user flows for digital products, focusing on clarity, structure, and usability. I combine UX thinking with frontend awareness and AI tools to explore ideas quickly, refine layouts, and improve product experiences through iteration.</p>
+        <div class="stats-row" data-reveal="fade" data-delay="3">
           <div class="astat"><div class="astat-n">5+</div><div class="astat-l">Projects</div></div>
           <div class="astat"><div class="astat-n">6</div><div class="astat-l">Months Exp</div></div>
           <div class="astat"><div class="astat-n">5+</div><div class="astat-l">Certifications</div></div>
         </div>
-        <div class="tools-clean">
+        <div class="tools-clean" data-reveal="fade" data-delay="2">
           <div class="tools-title">Design & Development Toolkit</div>
           <div class="tools-grid">
             <div class="tool-card"><h4>Graphic & Visual</h4><p>CorelDRAW, Photoshop, Illustrator</p></div>
@@ -84,493 +115,481 @@
             <div class="tool-card"><h4>AI Tools</h4><p>ChatGPT, Claude, Midjourney</p></div>
           </div>
         </div>
-        <div class="eyebrow" style="margin-top:32px">Experience</div>
-        <div class="exp-item">
+        <div class="eyebrow" style="margin-top:32px" data-reveal="fade">Experience</div>
+        <div class="exp-item" data-reveal="pop" data-delay="1">
           <div class="exp-header"><div class="exp-role">UI/UX Design Intern</div><div class="exp-period">Apr 2026 – May 2026</div></div>
           <div class="exp-company">LogicVeda Technologies</div>
           <ul class="exp-points"><li>Designed wireframes and interface layouts to improve usability</li><li>Collaborated on design tasks and iterated based on feedback</li></ul>
         </div>
-        <div class="exp-item">
+        <div class="exp-item" data-reveal="pop" data-delay="2">
           <div class="exp-header"><div class="exp-role">Web Developer Intern</div><div class="exp-period">Feb 2025 – Aug 2025</div></div>
           <div class="exp-company">Udupi Web Solution</div>
           <ul class="exp-points"><li>Designed intuitive UI for dashboards improving workflow clarity</li><li>Used AI tools to speed up design exploration</li></ul>
         </div>
-        <div class="eyebrow" style="margin-top:24px">Education</div>
-        <div class="edu-item"><div class="edu-year">2023–2025</div><div><div class="edu-deg">Master of Computer Applications (MCA)</div><div class="edu-school">Manipal Institute of Technology</div></div></div>
-        <div class="edu-item"><div class="edu-year">2020–2023</div><div><div class="edu-deg">Bachelor of Computer Applications (BCA)</div><div class="edu-school">MGM College, Udupi</div></div></div>
+        <div class="eyebrow" style="margin-top:24px" data-reveal="fade">Education</div>
+        <div class="edu-item" data-reveal="pop" data-delay="1"><div class="edu-year">2023–2025</div><div><div class="edu-deg">Master of Computer Applications (MCA)</div><div class="edu-school">Manipal Institute of Technology</div></div></div>
+        <div class="edu-item" data-reveal="pop" data-delay="2"><div class="edu-year">2020–2023</div><div><div class="edu-deg">Bachelor of Computer Applications (BCA)</div><div class="edu-school">MGM College, Udupi</div></div></div>
       </div>
     </div>
   </section>
 
   <!-- WORK / CASE STUDIES -->
-  <!-- WORK / CASE STUDIES -->
-<section id="work" class="section work-section">
-  <div class="work-header">
-    <div class="eyebrow">Selected Work</div>
-    <h2 class="section-title">Case <em>Studies</em></h2>
-    <p style="color:var(--tmid); max-width:520px">A collection of UX/UI case studies focused on usability, clarity, and real-world impact.</p>
-  </div>
-  <div class="projects">
-    
-    <!-- CARD 1 — HIREFLOW AI -->
-<div class="card reveal highlight">
-
-  <div class="card-thumb">
-    <img src="poster/ss2.png" class="thumb-img" alt="HireFlow AI Recruitment Platform">
-  </div>
-
-  <div class="card-body">
-
-    <h3>HireFlow AI Recruitment Platform</h3>
-
-    <div class="card-type">
-      Web Platform · UX Research · Product Design
+  <section id="work" class="section work-section">
+    <div class="work-header">
+      <div class="eyebrow" data-reveal="fade">Selected Work</div>
+      <h2 class="section-title" data-reveal="pop">Case <em>Studies</em></h2>
+      <p style="color:var(--tmid); max-width:520px" data-reveal="fade" data-delay="2">A collection of UX/UI case studies focused on usability, clarity, and real-world impact.</p>
     </div>
+    <div class="projects">
 
-    <p>
-      Designed an AI-assisted recruitment platform that streamlines candidate screening,
-      hiring pipeline management, and recruiter decision-making through a centralized workflow.
-    </p>
-
-    <div class="case-story">
-
-      <div>
-        <span>Problem</span>
-        Recruiters receive hundreds of applications and spend significant time manually reviewing resumes across multiple disconnected tools.
-      </div>
-
-      <div>
-        <span>Research</span>
-        Hiring workflows often depend on spreadsheets, emails, job portals, and calendars, creating inefficiencies and limited visibility.
-      </div>
-
-      <div>
-        <span>Solution</span>
-        Designed a centralized AI-powered recruitment platform with candidate screening, hiring pipelines, recruiter dashboards, and application tracking.
-      </div>
-
-      <div>
-        <span>Impact</span>
-        Reduced manual effort, improved hiring visibility, and enabled faster candidate evaluation and decision-making.
-      </div>
-
-    </div>
-
-    <div class="tags">
-      <span>UX Research</span>
-      <span>Product Design</span>
-      <span>AI Workflow</span>
-      <span>Dashboard Design</span>
-      <span>Figma</span>
-    </div>
-
-    <a href="https://docs.google.com/document/d/1VawMJ4s-aYobtZ8B62pflqbC9aGqxErvuAFyC5CwgUU/edit?usp=sharing"
-       target="_blank"
-       class="case-btn">
-       Read Full Case Study →
-    </a>
-
-  </div>
-
-</div>
-    
-   <!-- CARD 2 — WORK PROCESS MANAGER -->
-<div class="card reveal">
-
-  <div class="card-thumb">
-    <img src="poster/workmanger.png" class="thumb-img" alt="Work Process Manager">
-  </div>
-
-  <div class="card-body">
-
-    <h3>Work Process Manager System</h3>
-
-    <div class="card-type">
-      Web App · Dashboard · Development
-    </div>
-
-    <p>
-      Developed a web-based workflow management system to help organizations track tasks,
-      monitor employee progress, and improve operational efficiency.
-    </p>
-
-    <div class="case-story">
-
-      <div>
-        <span>Problem</span>
-        Teams lacked a centralized platform to monitor assignments, deadlines, and employee activities.
-      </div>
-
-      <div>
-        <span>Approach</span>
-        Created structured workflows, role-based access control, and dashboard-driven task management.
-      </div>
-
-      <div>
-        <span>Solution</span>
-        Built a responsive work process management system with employee tracking and workflow monitoring features.
-      </div>
-
-      <div>
-        <span>Impact</span>
-        Improved task visibility, streamlined communication, and increased process transparency.
-      </div>
-
-    </div>
-
-    <div class="tags">
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>JavaScript</span>
-      <span>Bootstrap</span>
-      <span>PHP</span>
-      <span>Laravel</span>
-      <span>MySQL</span>
-    </div>
-
-  </div>
-
-</div>
-    
-    <!-- CARD 3 — MOOD FOOD -->
-<div class="card reveal">
-
-  <div class="card-thumb">
-    <img src="img/Screenshot 2026-03-31 103517.png" class="thumb-img" alt="Mood Food App">
-  </div>
-
-  <div class="card-body">
-
-    <h3>Mood-Based Food Ordering App</h3>
-
-    <div class="card-type">
-      Mobile App · UX Research · UI Design
-    </div>
-
-    <p>
-      Designed a mood-driven food discovery experience that helps users decide what to eat faster by aligning recommendations with emotions.
-    </p>
-
-    <div class="case-story">
-
-      <div>
-        <span>Problem</span>
-        Users feel overwhelmed by too many food choices and experience decision fatigue.
-      </div>
-
-      <div>
-        <span>Insight</span>
-        Users often choose food based on mood rather than traditional food categories.
-      </div>
-
-      <div>
-        <span>Solution</span>
-        Introduced mood-based filtering and personalized recommendations to simplify discovery.
-      </div>
-
-      <div>
-        <span>Impact</span>
-        Reduced decision fatigue and improved overall food selection experience.
-      </div>
-
-    </div>
-
-    <div class="tags">
-      <span>UX Research</span>
-      <span>Figma</span>
-      <span>Prototyping</span>
-      <span>User Flows</span>
-    </div>
-
-    <a href="https://www.notion.so/Mood-Based-Food-Ordering-App-33218ab332e6806cb9e0e762c853a6d8"
-       target="_blank"
-       class="case-btn">
-       Read Full Case Study →
-    </a>
-
-  </div>
-
-</div>
-    
-    <!-- Card 4 - Bare Muse Wellness (NO CTA) -->
-    <div class="card reveal">
-      <div class="card-thumb"><img src="img/img2.png" alt="Bare Muse"></div>
-      <div class="card-body">
-        <h3>Bare Muse Wellness Website</h3>
-        <div class="card-type">Web · UI Design · Branding</div>
-        <p>Calming wellness experience with soft visual hierarchy.</p>
-        <div class="tags">
-          <span>Figma</span>
-          <span>UX Design</span>
-          <span>Branding</span>
+      <!-- CARD 1 — HIREFLOW AI -->
+      <div class="card reveal highlight">
+        <div class="card-thumb">
+          <img src="poster/ss2.png" class="thumb-img" alt="HireFlow AI Recruitment Platform">
+        </div>
+        <div class="card-body">
+          <h3>HireFlow AI Recruitment Platform</h3>
+          <div class="card-type">Web Platform · UX Research · Product Design</div>
+          <p>Designed an AI-assisted recruitment platform that simplifies candidate screening, hiring pipeline management, and recruiter decision making through a centralized workflow.</p>
+          <div class="case-story">
+            <div><span>Problem</span>Recruiters spend significant time reviewing applications across multiple disconnected tools, resulting in slow and inefficient hiring processes.</div>
+            <div><span>Research</span>Conducted user research, competitor analysis, and workflow mapping to identify pain points in recruitment and candidate management.</div>
+            <div><span>Solution</span>Designed a centralized AI-powered platform with candidate screening, recruiter dashboards, hiring pipelines, and application tracking.</div>
+            <div><span>Impact</span>Improved workflow visibility, reduced manual effort, and streamlined hiring decisions through a unified recruitment experience.</div>
+          </div>
+          <div class="project-details">
+            <div class="detail-item"><strong>Role</strong><span>UX/UI Designer</span></div>
+            <div class="detail-item"><strong>Process</strong><span>Research → Personas → User Flows → IA → Wireframes → UI Design → Prototype</span></div>
+            <div class="detail-item"><strong>Tools</strong><span>Figma, FigJam, Canva, ChatGPT</span></div>
+          </div>
+          <div class="tags">
+            <span>UX Research</span><span>Product Design</span><span>AI Workflow</span>
+            <span>Dashboard Design</span><span>User Flows</span><span>Wireframing</span><span>Figma</span>
+          </div>
+          <a href="https://app.notion.com/p/HireFlow-AI-37692059668d80bf97fdfd2d94d36a65?source=copy_link" target="_blank" class="case-btn">Read Full Case Study →</a>
         </div>
       </div>
+
+      <!-- CARD 2 — WORK PROCESS MANAGER -->
+      <div class="card reveal">
+        <div class="card-thumb">
+          <img src="poster/workmanger.png" class="thumb-img" alt="Work Process Manager">
+        </div>
+        <div class="card-body">
+          <h3>Work Process Manager System</h3>
+          <div class="card-type">Web App · Dashboard · Development</div>
+          <p>Developed a web-based workflow management system to help organizations track tasks, monitor employee progress, and improve operational efficiency.</p>
+          <div class="case-story">
+            <div><span>Problem</span>Teams lacked a centralized platform to monitor assignments, deadlines, and employee activities.</div>
+            <div><span>Approach</span>Created structured workflows, role-based access control, and dashboard-driven task management.</div>
+            <div><span>Solution</span>Built a responsive work process management system with employee tracking and workflow monitoring features.</div>
+            <div><span>Impact</span>Improved task visibility, streamlined communication, and increased process transparency.</div>
+          </div>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>PHP</span><span>Laravel</span><span>MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 — MOOD FOOD -->
+      <div class="card reveal">
+        <div class="card-thumb">
+          <img src="img/Screenshot 2026-03-31 103517.png" class="thumb-img" alt="Mood Food App">
+        </div>
+        <div class="card-body">
+          <h3>Mood-Based Food Ordering App</h3>
+          <div class="card-type">Mobile App · UX Research · UI Design</div>
+          <p>Designed a mood-driven food discovery experience that helps users decide what to eat faster by aligning recommendations with emotions.</p>
+          <div class="case-story">
+            <div><span>Problem</span>Users feel overwhelmed by too many food choices and experience decision fatigue.</div>
+            <div><span>Insight</span>Users often choose food based on mood rather than traditional food categories.</div>
+            <div><span>Solution</span>Introduced mood-based filtering and personalized recommendations to simplify discovery.</div>
+            <div><span>Impact</span>Reduced decision fatigue and improved overall food selection experience.</div>
+          </div>
+          <div class="tags">
+            <span>UX Research</span><span>Figma</span><span>Prototyping</span><span>User Flows</span>
+          </div>
+          <a href="https://www.notion.so/Mood-Based-Food-Ordering-App-33218ab332e6806cb9e0e762c853a6d8" target="_blank" class="case-btn">Read Full Case Study →</a>
+        </div>
+      </div>
+
+      <!-- CARD 4 — BARE MUSE -->
+      <div class="card reveal">
+        <div class="card-thumb"><img src="img/img2.png" alt="Bare Muse"></div>
+        <div class="card-body">
+          <h3>Bare Muse Wellness Website</h3>
+          <div class="card-type">Web · UI Design · Branding</div>
+          <p>Calming wellness experience with soft visual hierarchy.</p>
+          <div class="tags">
+            <span>Figma</span><span>UX Design</span><span>Branding</span>
+          </div>
+        </div>
+      </div>
+
     </div>
-    
-  </div>
-</section>
+  </section>
+
   <!-- CREATIVE ARCHIVE -->
   <section id="archive" class="section archive-section">
-    <div class="eyebrow">Creative Portfolio</div>
-    <h2 class="section-title">Brand <em>Identity</em> &amp; Visual <em>Design</em></h2>
-    <p class="archive-sub">From logos to campaign creatives, each piece communicates with clarity and character.</p>
-    <div class="archive-tools"><span class="tool-chip">🎨 Canva</span><span class="tool-chip">🖌 Photoshop</span><span class="tool-chip">✒ Illustrator</span><span class="tool-chip">◆ CorelDRAW</span></div>
-   <!-- ROW 1 - LEFT SCROLL (FAST) -->
-<div class="marquee">
-  <div class="marquee-track">
-    <img src="poster/image2.png" alt="">
-    <img src="poster/CoffePoster (1).jpg" alt="">
-    <img src="poster/Post1.png" alt="">
-    <img src="poster/Impact.png" alt="">
-    <img src="poster/Velora Jewelz(Jewellery Care).png" alt="">
-    <img src="poster/Post2.png" alt="">
-    <img src="poster/vellora1.png" alt="">
-    <img src="poster/Poster - Admissions Open 2026–27!.png" alt="">
-    <img src="poster/Logo(without bg).png" alt="">
-    <img src="poster/Promotional Poster.jpg" alt="">
-    <img src="poster/ss1.png" alt="">
-    <!-- DUPLICATE FOR SEAMLESS LOOP -->
-    <img src="poster/CTA.png" alt="">
-    <img src="poster/image2.png" alt="">
-    <img src="poster/vellora1.png" alt="">
-    <img src="poster/Poster - Admissions Open 2026–27!.png" alt="">
-    <img src="poster/Logo(without bg).png" alt="">
-    <img src="poster/Promotional Poster.jpg" alt="">
-    <img src="poster/ss1.png" alt="">
-  </div>
-</div>
+    <div class="eyebrow" data-reveal="fade">Creative Portfolio</div>
+    <h2 class="section-title" data-reveal="pop">Brand <em>Identity</em> &amp; Visual <em>Design</em></h2>
+    <p class="archive-sub" data-reveal="fade" data-delay="2">From logos to campaign creatives, each piece communicates with clarity and character.</p>
+    <div class="archive-tools" data-reveal="fade" data-delay="3">
+      <span class="tool-chip">🎨 Canva</span>
+      <span class="tool-chip">🖌 Photoshop</span>
+      <span class="tool-chip">✒ Illustrator</span>
+      <span class="tool-chip">◆ CorelDRAW</span>
+    </div>
 
-<!-- ROW 2 - RIGHT SCROLL -->
-<div class="marquee reverse">
-  <div class="marquee-track">
-    <img src="poster/Cover (3).png" alt="">
-    <img src="poster/Poster - Charu's Closet Sarees for You.png" alt="">
-    <img src="poster/Frame2.jpg" alt="">
-    <img src="poster/Challenge (2).png" alt="">
-    <!-- DUPLICATE FOR SEAMLESS LOOP -->
-    <img src="poster/Cover (3).png" alt="">
-    <img src="poster/Poster - Charu's Closet Sarees for You.png" alt="">
-    <img src="poster/image.png" alt="">
-    <img src="poster/Intro.png" alt="">
-    <img src="poster/Frame2.jpg" alt="">
-  </div>
-</div>
-    <div class="archive-cta"><a href="https://www.behance.net/mithalikunder" target="_blank" class="archive-btn">Explore Full Behance Portfolio →</a></div>
+    <div class="marquee">
+      <div class="marquee-track">
+        <img src="poster/image2.png" alt=""><img src="poster/CoffePoster (1).jpg" alt="">
+        <img src="poster/Post1.png" alt=""><img src="poster/Impact.png" alt="">
+        <img src="poster/Velora Jewelz(Jewellery Care).png" alt=""><img src="poster/Post2.png" alt="">
+        <img src="poster/vellora1.png" alt=""><img src="poster/Poster - Admissions Open 2026–27!.png" alt="">
+        <img src="poster/Logo(without bg).png" alt=""><img src="poster/Promotional Poster.jpg" alt="">
+        <img src="poster/ss1.png" alt=""><img src="poster/CTA.png" alt="">
+        <img src="poster/image2.png" alt=""><img src="poster/vellora1.png" alt="">
+        <img src="poster/Poster - Admissions Open 2026–27!.png" alt=""><img src="poster/Logo(without bg).png" alt="">
+        <img src="poster/Promotional Poster.jpg" alt=""><img src="poster/ss1.png" alt="">
+      </div>
+    </div>
+
+    <div class="marquee reverse">
+      <div class="marquee-track">
+        <img src="poster/Cover (3).png" alt=""><img src="poster/Poster - Charu's Closet Sarees for You.png" alt="">
+        <img src="poster/Frame2.jpg" alt=""><img src="poster/Challenge (2).png" alt="">
+        <img src="poster/Cover (3).png" alt=""><img src="poster/Poster - Charu's Closet Sarees for You.png" alt="">
+        <img src="poster/image.png" alt=""><img src="poster/Intro.png" alt="">
+        <img src="poster/Frame2.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="archive-cta" data-reveal="pop">
+      <a href="https://www.behance.net/mithalikunder" target="_blank" class="archive-btn">Explore Full Behance Portfolio →</a>
+    </div>
   </section>
 
   <!-- PROCESS SECTION -->
   <section id="process" class="section process-bg">
-    <div class="process-intro"><div><div class="eyebrow">How I Work</div><h2 class="section-title">My Design <em>Process</em></h2></div><p class="section-sub" style="margin-bottom:0">Every project follows a research-backed, iterative approach combining user empathy with strategic thinking.</p></div>
+    <div class="process-intro">
+      <div>
+        <div class="eyebrow" data-reveal="fade">How I Work</div>
+        <h2 class="section-title" data-reveal="pop">My Design <em>Process</em></h2>
+      </div>
+      <p class="section-sub" style="margin-bottom:0" data-reveal="fade" data-delay="3">Every project follows a research-backed, iterative approach combining user empathy with strategic thinking.</p>
+    </div>
     <div class="process-grid">
-      <div class="process-card active"><div class="pnum">01</div><div class="ptitle">Understand</div><ul class="pitems"><li>Talk to users</li><li>Understand the problem</li><li>Identify pain points</li></ul></div>
-      <div class="process-card"><div class="pnum">02</div><div class="ptitle">Plan</div><ul class="pitems"><li>Define user needs</li><li>Set clear goals</li><li>Create simple flows</li></ul></div>
-      <div class="process-card active"><div class="pnum">03</div><div class="ptitle">Design</div><ul class="pitems"><li>Create wireframes</li><li>Design clean UI</li><li>Build prototypes</li></ul></div>
-      <div class="process-card"><div class="pnum">04</div><div class="ptitle">Improve</div><ul class="pitems"><li>Test with users</li><li>Fix issues</li><li>Refine design</li></ul></div>
+      <div class="process-card active" data-reveal="pop" data-delay="1">
+        <div class="pnum">01</div><div class="ptitle">Understand</div>
+        <ul class="pitems"><li>Talk to users</li><li>Understand the problem</li><li>Identify pain points</li></ul>
+      </div>
+      <div class="process-card" data-reveal="pop" data-delay="2">
+        <div class="pnum">02</div><div class="ptitle">Plan</div>
+        <ul class="pitems"><li>Define user needs</li><li>Set clear goals</li><li>Create simple flows</li></ul>
+      </div>
+      <div class="process-card active" data-reveal="pop" data-delay="3">
+        <div class="pnum">03</div><div class="ptitle">Design</div>
+        <ul class="pitems"><li>Create wireframes</li><li>Design clean UI</li><li>Build prototypes</li></ul>
+      </div>
+      <div class="process-card" data-reveal="pop" data-delay="4">
+        <div class="pnum">04</div><div class="ptitle">Improve</div>
+        <ul class="pitems"><li>Test with users</li><li>Fix issues</li><li>Refine design</li></ul>
+      </div>
     </div>
   </section>
 
   <!-- EXPERTISE SECTION -->
   <section id="services" class="services-section">
-   <div class="eyebrow">Capabilities</div>
+    <div class="eyebrow" data-reveal="fade" style="color:var(--burg-p)">Capabilities</div>
+    <h2 class="section-title" data-reveal="pop" style="color:var(--blush-l)">Design, Data & <em>Development</em></h2>
+    <p class="section-sub" data-reveal="fade" data-delay="2" style="color:rgba(255,255,255,.7)">Blending UX design, frontend development, analytics, and visual storytelling to create meaningful digital experiences.</p>
 
-<h2 class="section-title" style="color:var(--blush-l)">
-  Design, Data & <em>Development</em>
-</h2>
-
-<p class="section-sub" style="color:rgba(255,255,255,.7)">
-  Blending UX design, frontend development, analytics, and visual storytelling to create meaningful digital experiences.
-</p>
     <div class="services-grid">
+      <div class="srv-card" data-reveal="pop" data-delay="1">
+        <div class="srv-num">01</div>
+        <div class="srv-name">UX/UI Design</div>
+        <p class="srv-desc">Designing intuitive digital experiences through user-centered thinking, wireframing, prototyping, and interface design.</p>
+        <ul class="srv-list"><li>User Flows</li><li>Wireframing</li><li>Prototyping</li><li>Design Systems</li></ul>
+      </div>
+      <div class="srv-card" data-reveal="pop" data-delay="2">
+        <div class="srv-num">02</div>
+        <div class="srv-name">Dashboard & Product Design</div>
+        <p class="srv-desc">Creating recruiter, HR, analytics, and business dashboards that simplify complex workflows and decision-making.</p>
+        <ul class="srv-list"><li>HR Dashboards</li><li>Admin Panels</li><li>Workflow Systems</li><li>Product Thinking</li></ul>
+      </div>
+      <div class="srv-card" data-reveal="pop" data-delay="3">
+        <div class="srv-num">03</div>
+        <div class="srv-name">Frontend Development</div>
+        <p class="srv-desc">Translating designs into responsive and functional interfaces using modern web technologies.</p>
+        <ul class="srv-list"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+      </div>
+      <div class="srv-card" data-reveal="pop" data-delay="4">
+        <div class="srv-num">04</div>
+        <div class="srv-name">Data & Visualization</div>
+        <p class="srv-desc">Presenting information clearly through dashboards, reports, analytics, and data-driven interfaces.</p>
+        <ul class="srv-list"><li>Power BI</li><li>MySQL</li><li>Analytics</li><li>Reporting Systems</li></ul>
+      </div>
+      <div class="srv-card" data-reveal="pop" data-delay="5">
+        <div class="srv-num">05</div>
+        <div class="srv-name">Visual Design & Branding</div>
+        <p class="srv-desc">Crafting brand identities, marketing creatives, social media visuals, presentations, and advertising assets.</p>
+        <ul class="srv-list"><li>Logo Design</li><li>Brand Identity</li><li>Poster Design</li><li>Creative Campaigns</li></ul>
+      </div>
+    </div>
 
-  <!-- 01 -->
-  <div class="srv-card">
-    <div class="srv-num">01</div>
-    <div class="srv-name">UX/UI Design</div>
-
-    <p class="srv-desc">
-      Designing intuitive digital experiences through user-centered thinking, wireframing, prototyping, and interface design.
-    </p>
-
-    <ul class="srv-list">
-      <li>User Flows</li>
-      <li>Wireframing</li>
-      <li>Prototyping</li>
-      <li>Design Systems</li>
-    </ul>
-  </div>
-
-  <!-- 02 -->
-  <div class="srv-card">
-    <div class="srv-num">02</div>
-    <div class="srv-name">Dashboard & Product Design</div>
-
-    <p class="srv-desc">
-      Creating recruiter, HR, analytics, and business dashboards that simplify complex workflows and decision-making.
-    </p>
-
-    <ul class="srv-list">
-      <li>HR Dashboards</li>
-      <li>Admin Panels</li>
-      <li>Workflow Systems</li>
-      <li>Product Thinking</li>
-    </ul>
-  </div>
-
-  <!-- 03 -->
-  <div class="srv-card">
-    <div class="srv-num">03</div>
-    <div class="srv-name">Frontend Development</div>
-
-    <p class="srv-desc">
-      Translating designs into responsive and functional interfaces using modern web technologies.
-    </p>
-
-    <ul class="srv-list">
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>Bootstrap</li>
-      <li>JavaScript</li>
-    </ul>
-  </div>
-
-  <!-- 04 -->
-  <div class="srv-card">
-    <div class="srv-num">04</div>
-    <div class="srv-name">Data & Visualization</div>
-
-    <p class="srv-desc">
-      Presenting information clearly through dashboards, reports, analytics, and data-driven interfaces.
-    </p>
-
-    <ul class="srv-list">
-      <li>Power BI</li>
-      <li>MySQL</li>
-      <li>Analytics</li>
-      <li>Reporting Systems</li>
-    </ul>
-  </div>
-
-  <!-- 05 -->
-  <div class="srv-card">
-    <div class="srv-num">05</div>
-    <div class="srv-name">Visual Design & Branding</div>
-
-    <p class="srv-desc">
-      Crafting brand identities, marketing creatives, social media visuals, presentations, and advertising assets.
-    </p>
-
-    <ul class="srv-list">
-      <li>Logo Design</li>
-      <li>Brand Identity</li>
-      <li>Poster Design</li>
-      <li>Creative Campaigns</li>
-    </ul>
-  </div>
-
-</div>
     <div class="capability-stats">
+      <div class="cap-stat" data-reveal="pop" data-delay="1"><span>5+</span><p>UX Projects</p></div>
+      <div class="cap-stat" data-reveal="pop" data-delay="2"><span>20+</span><p>Visual Designs</p></div>
+      <div class="cap-stat" data-reveal="pop" data-delay="3"><span>2</span><p>Internships</p></div>
+      <div class="cap-stat" data-reveal="pop" data-delay="4"><span>5+</span><p>Certifications</p></div>
+    </div>
 
-  <div class="cap-stat">
-    <span>5+</span>
-    <p>UX Projects</p>
-  </div>
-
-  <div class="cap-stat">
-    <span>20+</span>
-    <p>Visual Designs</p>
-  </div>
-
-  <div class="cap-stat">
-    <span>2</span>
-    <p>Internships</p>
-  </div>
-
-  <div class="cap-stat">
-    <span>5+</span>
-    <p>Certifications</p>
-  </div>
-
-</div>
-    
-    <div class="certs-row"><div class="certs-heading">Learning & Certifications</div><div class="certs-wrap"><div class="cert-item">✦ Figma UI/UX Bootcamp</div><div class="cert-item">✦ Generative AI Workshop</div><div class="cert-item">✦ Google Project Management</div><div class="cert-item">✦ Deloitte Data Analytics</div></div></div>
+    <div class="certs-row" data-reveal="fade">
+      <div class="certs-heading">Learning & Certifications</div>
+      <div class="certs-wrap">
+        <div class="cert-item">✦ Figma UI/UX Bootcamp</div>
+        <div class="cert-item">✦ Generative AI Workshop</div>
+        <div class="cert-item">✦ Google Project Management</div>
+        <div class="cert-item">✦ Deloitte Data Analytics</div>
+      </div>
+    </div>
   </section>
 
   <!-- CONTACT -->
   <section id="contact" class="contact-section">
-    <div class="contact-left"><div class="eyebrow" style="color:rgba(196,99,122,0.6)">Get In Touch</div><h2 class="contact-h">Let's <em>create</em><br>something beautiful.</h2><p class="contact-sub">Open to full-time opportunities.</p><div class="contact-links"><a href="mailto:mithali.kunder8@gmail.com" class="contact-link"><div class="link-icon">@</div>mithali.kunder8@gmail.com</a><a href="tel:+917483959076" class="contact-link"><div class="link-icon">✆</div>+91-7483959076</a><div class="contact-link"><div class="link-icon">◈</div>Udupi, Karnataka, India</div></div><div class="social-row"><a href="https://www.linkedin.com/in/mithali-kunder" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a><a href="https://www.behance.net/mithalikunder" target="_blank" class="social-btn"><i class="fab fa-behance"></i></a><a href="https://github.com/Mithali123" target="_blank" class="social-btn"><i class="fab fa-github"></i></a></div></div>
-    <div class="contact-right"><div class="contact-card"><div class="contact-title">Quick Connect</div><p class="contact-text">The fastest way to reach me is through email or LinkedIn. I respond within 24 hours.</p><div class="contact-actions"><a href="mailto:mithali.kunder8@gmail.com" class="contact-btn primary">Email Me →</a><a href="https://drive.google.com/file/d/1Lq6xp5tqYJKctfqUTJVkUIYFSyJRTgDX/view?usp=sharing" download class="contact-btn secondary">Download Resume ↓</a></div></div></div>
+    <div class="contact-left">
+      <div class="eyebrow" style="color:rgba(196,99,122,0.6)" data-reveal="fade">Get In Touch</div>
+      <h2 class="contact-h" data-reveal="pop">Let's <em>create</em><br>something beautiful.</h2>
+      <p class="contact-sub" data-reveal="fade" data-delay="2">Open to full-time opportunities.</p>
+      <div class="contact-links" data-reveal="fade" data-delay="3">
+        <a href="mailto:mithali.kunder8@gmail.com" class="contact-link"><div class="link-icon">@</div>mithali.kunder8@gmail.com</a>
+        <a href="tel:+917483959076" class="contact-link"><div class="link-icon">✆</div>+91-7483959076</a>
+        <div class="contact-link"><div class="link-icon">◈</div>Udupi, Karnataka, India</div>
+      </div>
+      <div class="social-row" data-reveal="pop" data-delay="4">
+        <a href="https://www.linkedin.com/in/mithali-kunder" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.behance.net/mithalikunder" target="_blank" class="social-btn"><i class="fab fa-behance"></i></a>
+        <a href="https://github.com/Mithali123" target="_blank" class="social-btn"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="contact-right">
+      <div class="contact-card" data-reveal="pop">
+        <div class="contact-title">Quick Connect</div>
+        <p class="contact-text">The fastest way to reach me is through email or LinkedIn. I respond within 24 hours.</p>
+        <div class="contact-actions">
+          <a href="mailto:mithali.kunder8@gmail.com" class="contact-btn primary">Email Me →</a>
+          <a href="https://drive.google.com/file/d/1NsQtZW8BXOlz8SROMjiR48pqBlE1gF7L/view?usp=sharing" download class="contact-btn secondary">Download Resume ↓</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <footer><div class="footer-logo">Mithali Kunder — UX/UI Designer</div><div class="footer-copy">© 2026</div></footer>
+  <footer>
+    <div class="footer-logo">Mithali Kunder — UX/UI Designer</div>
+    <div class="footer-copy">© 2026</div>
+  </footer>
 
   <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const reveals = document.querySelectorAll('.reveal');
-      const observer = new IntersectionObserver((entries) => { entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.15 });
-      reveals.forEach(r => observer.observe(r));
-      const navLinks = document.querySelectorAll('.nav a[href^="#"]');
-      const sections = document.querySelectorAll('section[id]');
-      window.addEventListener('scroll', () => {
-        let current = '';
-        sections.forEach(s => { const rect = s.getBoundingClientRect(); if(rect.top <= 150 && rect.bottom >= 100) current = s.getAttribute('id'); });
-        navLinks.forEach(l => { l.style.color = 'rgba(242,212,217,0.7)'; if(l.getAttribute('href') === `#${current}`) l.style.color = '#F2D4D9'; });
-      });
-    });/* Nav active state */
-const links = document.querySelectorAll('.nav a[href^="#"]');
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if(e.isIntersecting){
-      links.forEach(l => l.style.color = 'rgba(242,212,217,0.65)');
-      const id = e.target.id || e.target.closest('[id]')?.id;
-      const active = document.querySelector(`.nav a[href="#${id}"]`);
-      if(active) active.style.color = '#F2D4D9';
+    /* ===== CURTAIN INTRO ===== */
+    const curtain = document.getElementById('curtain');
+    let curtainDone = false;
+    let curtainLifting = false;
+
+    // Lock body scroll on load
+    document.body.classList.add('curtain-active');
+
+    function liftCurtain() {
+      if (curtainLifting) return;
+      curtainLifting = true;
+      curtain.classList.add('lifting');
+      // After transition ends, remove from flow and unlock scroll
+      curtain.addEventListener('transitionend', () => {
+        curtain.style.display = 'none';
+        curtainDone = true;
+        document.body.classList.remove('curtain-active');
+      }, { once: true });
     }
-  });
-}, {threshold: 0.4});
-document.querySelectorAll('[id]').forEach(s => observer.observe(s));
 
-/* Category filter */
-function filterWorks(cat, btn) {
-  document.querySelectorAll('.mw-filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.mw-category').forEach(section => {
-    if (cat === 'all') {
-      section.style.display = 'block';
-    } else {
-      section.style.display = section.dataset.cat === cat ? 'block' : 'none';
-    }
-  });
-}
+    // Scroll wheel lifts curtain
+    window.addEventListener('wheel', e => {
+      if (!curtainDone && e.deltaY > 0) liftCurtain();
+    }, { passive: true });
 
-/*case study*/
+    // Touch swipe up lifts curtain
+    let touchStartY = 0;
+    window.addEventListener('touchstart', e => { touchStartY = e.touches[0].clientY; }, { passive: true });
+    window.addEventListener('touchmove', e => {
+      if (!curtainDone && (touchStartY - e.touches[0].clientY) > 40) liftCurtain();
+    }, { passive: true });
 
-document.addEventListener("DOMContentLoaded", function () {
-
-  const cards = document.querySelectorAll('.reveal');
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
+    // Keyboard (arrow down / space / page down) lifts curtain
+    window.addEventListener('keydown', e => {
+      if (!curtainDone && ['ArrowDown','Space','PageDown'].includes(e.code)) liftCurtain();
     });
-  }, {
-    threshold: 0.15
-  });
 
-  cards.forEach(card => {
-    observer.observe(card);
-  });
+    /* ===== CUSTOM CURSOR ===== */
+    const dot     = document.getElementById('cursorDot');
+    const ring    = document.getElementById('cursorRing');
+    const bracket = document.getElementById('cursorBracket');
+    const bSpans  = bracket.querySelectorAll('span');
+    let mx = 0, my = 0, rx = 0, ry = 0, bx = 0, by = 0;
 
-});
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.left = mx + 'px';
+      dot.style.top  = my + 'px';
+    });
 
-// Add this to your script
-document.querySelectorAll('.marquee-track').forEach(track => {
-  const images = track.innerHTML;
-  // Duplicate content twice for smooth infinite scroll
-  track.innerHTML = images + images;
-});
+    (function animLag() {
+      rx += (mx - rx) * 0.18;
+      ry += (my - ry) * 0.18;
+      ring.style.left = rx + 'px';
+      ring.style.top  = ry + 'px';
 
+      bx += (mx - bx) * 0.10;
+      by += (my - by) * 0.10;
+      bracket.style.left = bx + 'px';
+      bracket.style.top  = by + 'px';
+
+      requestAnimationFrame(animLag);
+    })();
+
+    /* Hover state — crosshair grows, brackets open wide */
+    document.querySelectorAll('a, button, .tool-card, .srv-card, .process-card, .stat-box').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        dot.style.width  = '5px';
+        dot.style.height = '5px';
+        dot.style.background = 'var(--burg-p)';
+
+        ring.style.width  = '44px';
+        ring.style.height = '44px';
+        ring.style.opacity = '0.5';
+
+        bracket.style.width  = '34px';
+        bracket.style.height = '34px';
+        bSpans.forEach(s => {
+          s.style.width  = '10px';
+          s.style.height = '10px';
+          s.style.borderColor = 'var(--burg-p)';
+        });
+      });
+      el.addEventListener('mouseleave', () => {
+        dot.style.width  = '6px';
+        dot.style.height = '6px';
+        dot.style.background = 'var(--burg)';
+
+        ring.style.width  = '28px';
+        ring.style.height = '28px';
+        ring.style.opacity = '1';
+
+        bracket.style.width  = '20px';
+        bracket.style.height = '20px';
+        bSpans.forEach(s => {
+          s.style.width  = '6px';
+          s.style.height = '6px';
+          s.style.borderColor = 'var(--burg)';
+        });
+      });
+    });
+
+    /* ===== SCROLL REVEAL ===== */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
+
+    /* ===== CARD REVEAL (legacy .reveal class) ===== */
+    const cardObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          cardObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((r, i) => {
+      r.style.transitionDelay = (i * 0.12) + 's';
+      cardObserver.observe(r);
+    });
+
+    /* ===== ACTIVE NAV ===== */
+    const navLinks = document.querySelectorAll('.nav a[href^="#"]');
+    const sections = document.querySelectorAll('section[id]');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        const rect = s.getBoundingClientRect();
+        if (rect.top <= 150 && rect.bottom >= 100) current = s.getAttribute('id');
+      });
+      navLinks.forEach(l => {
+        l.style.color = 'rgba(242,212,217,0.75)';
+        if (l.getAttribute('href') === `#${current}`) l.style.color = '#F6E8EB';
+      });
+    });
+
+    /* ===== PARALLAX GLOW ===== */
+    const glow = document.querySelector('.hero-bg-glow');
+    if (glow) {
+      document.querySelector('.hero-right')?.addEventListener('mousemove', e => {
+        const rect = e.currentTarget.getBoundingClientRect();
+        const xPct = (e.clientX - rect.left) / rect.width;
+        const yPct = (e.clientY - rect.top) / rect.height;
+        glow.style.transform = `translate(${(xPct - 0.5) * 40}px, ${(yPct - 0.5) * 40}px)`;
+      });
+    }
+
+    /* ===== STAGGER TOOL CARDS ===== */
+    document.querySelectorAll('.tool-card').forEach((card, i) => {
+      card.style.transitionDelay = (i * 0.06) + 's';
+    });
+
+    /* ===== COUNT-UP ANIMATION ===== */
+    function countUp(el, target, suffix = '') {
+      const isNum = !isNaN(parseInt(target));
+      if (!isNum) return;
+      const num = parseInt(target);
+      let current = 0;
+      const step = Math.max(1, Math.floor(num / 30));
+      const interval = setInterval(() => {
+        current = Math.min(current + step, num);
+        el.textContent = current + suffix;
+        if (current >= num) clearInterval(interval);
+      }, 40);
+    }
+
+    const statObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const n = entry.target;
+          const raw = n.textContent.trim();
+          const hasPlus = raw.includes('+');
+          const num = raw.replace('+', '').replace('MCA','');
+          if (!isNaN(parseInt(num))) {
+            countUp(n, parseInt(num), hasPlus ? '+' : '');
+          }
+          statObserver.unobserve(n);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.stat-n, .astat-n, .cap-stat span').forEach(el => {
+      statObserver.observe(el);
+    });
+
+    /* ===== MARQUEE DUPLICATE ===== */
+    document.querySelectorAll('.marquee-track').forEach(track => {
+      const original = track.innerHTML;
+      track.innerHTML = original + original;
+    });
   </script>
 </body>
 </html>
